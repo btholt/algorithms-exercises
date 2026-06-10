@@ -12,6 +12,7 @@
 
 function bubbleSort(nums) {
   // code goes here
+  console.log("oi");
 }
 
 // unit tests
